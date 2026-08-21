@@ -1,0 +1,6 @@
+{
+  "name": "JARVIS",
+  "description": "AI assistant created by Sujeet Kumar with live Gemini intelligence, advanced multi-language coding capabilities, full internet knowledge, system diagnostics, memory vault, and local fallback engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

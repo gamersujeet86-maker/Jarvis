@@ -1,0 +1,56 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer Arc Reactor Ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,23 A31,31 0 1,0 54.01,23"
+        android:strokeWidth="2.5"
+        android:strokeColor="#00F0FF" />
+    
+    <!-- Secondary Dashed Segment Ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,27 A27,27 0 1,0 54.01,27"
+        android:strokeWidth="1.2"
+        android:strokeColor="#00C2FF" />
+
+    <!-- Reactor Segment Notches (Top, Bottom, Left, Right) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,18 L54,25 M54,83 L54,90 M18,54 L25,54 M83,54 L90,54"
+        android:strokeWidth="2.5"
+        android:strokeColor="#00F0FF" />
+
+    <!-- Corner Brackets -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M32,32 L36,32 M32,32 L32,36 M76,32 L72,32 M76,32 L76,36 M32,76 L36,76 M32,76 L32,72 M76,76 L72,76 M76,76 L76,72"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FFB800" />
+
+    <!-- Ambient Glow behind J -->
+    <path
+        android:fillColor="#1F00E5FF"
+        android:pathData="M54,34 A20,20 0 1,0 54.01,34" />
+
+    <!-- Bold Futuristic 'J' Symbol (Cyan Base) -->
+    <path
+        android:fillColor="#00F0FF"
+        android:pathData="M42,35 H66 V43 H58 V62 C58,68 53,72 46,72 C39,72 34,68 34,61 H43 C43,64 44.5,65.5 46.5,65.5 C48.5,65.5 50,64 50,61 V43 H42 Z" />
+
+    <!-- Gold Accent Stroke / Core Highlight on 'J' -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M44,37 H64 V41 H56 V61 C56,66 52,70 46,70 C41,70 37,66 37,61"
+        android:strokeWidth="1"
+        android:strokeColor="#FFB800" />
+
+    <!-- Central Tech Dot -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,49 A2.5,2.5 0 1,0 54.01,49" />
+</vector>
